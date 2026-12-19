@@ -1,0 +1,9 @@
+{
+  "porkbun": {
+    "TYPE": "PORKBUN",
+    "api_key": "$PORKBUN_API_KEY",
+    "secret_key": "$PORKBUN_SECRET",
+    "max_attempts": "10",
+    "max_duration": "5m"
+  }
+}
