@@ -1,0 +1,27 @@
+# $schema: https://www.schemastore.org/github-workflow.json
+
+name: "Push DNS configs"
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  dnscontrol:
+    runs-on: ubuntu-latest
+    environment: Porkbun
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v7.0.1
+      - name: dnscontrol
+        uses: DNSControl/dnscontrol-action@v1.4.0
+        with:
+          cmdargs: push
+          check: true
+        env:
+          PORKBUN_API_KEY: ${{ secrets.PORKBUN_API_KEY }}
+          PORKBUN_SECRET: ${{ secrets.PORKBUN_SECRET }}
