@@ -2,6 +2,9 @@ D("vocasoc.moe", REGISTRAR("porkbun"), SERVICE("porkbun"),
     // Github Pages
     CNAME("uoe", "edinburgh-vocasoc.github.io."),
     TXT("_github-pages-challenge-Edinburgh-Vocasoc.uoe", "30520e113c8ab1e51dddf10395f2ef"),
+
+    // Github Pages - KCL Vocaloid Society
+    CNAME("kcl", "kcl-vocaloid.github.io."),
     
     // Minecraft
     A("mc.uoe", "209.16.157.132"),
